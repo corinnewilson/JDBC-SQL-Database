@@ -1,0 +1,9 @@
+Airline|Origin|Destination|MinDuration
+Delta|a|x|3
+Delta|a|y|6
+Delta|x|y|3
+Delta|z|b|3
+Emirates|y|z|3
+United|a|b|30
+United|a|c|10
+United|c|b|20

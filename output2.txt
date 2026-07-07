@@ -1,0 +1,13 @@
+Airline|Origin|Destination|MinDuration
+United|a|b|12
+United|a|c|10
+United|a|x|3
+United|a|y|6
+United|a|z|9
+United|c|b|20
+United|x|b|9
+United|x|y|3
+United|x|z|6
+United|y|b|6
+United|y|z|3
+United|z|b|3
